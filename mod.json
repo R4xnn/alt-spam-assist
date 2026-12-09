@@ -1,9 +1,11 @@
+
 {
 	"geode": "5.9.0",
 	"gd": {
 		"win": "2.2081",
 		"android": "2.2081",
-		"mac": "2.2081"
+		"mac": "2.2081",
+		"ios": "2.2081"
 	},
 	"id": "ramiro87553.alternate-spam-assist",
 	"name": "Alternate Spam Assist",
@@ -25,10 +27,7 @@
 			"type": "string",
 			"name": "Mode",
 			"default": "Match",
-			"one-of": [
-				"Match",
-				"Fixed"
-			]
+			"one-of": ["Match", "Fixed"]
 		},
 		"fixed-cps": {
 			"type": "float",
